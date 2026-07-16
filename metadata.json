@@ -1,0 +1,6 @@
+{
+  "name": "电路导体与绝缘体实验",
+  "description": "一个美观、趣味、多巴胺配色的物理学电路导体与绝缘体科学探究实验",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
